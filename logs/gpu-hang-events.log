@@ -1,0 +1,119 @@
+2026-11-22T13:34:10-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] AMDGPU device coredump file has been created
+2026-11-22T13:34:10-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] Check your /sys/class/drm/card1/device/devcoredump/data
+2026-11-22T13:34:10-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring gfx_0.0.0 timeout, signaled seq=39803165, emitted seq=39803167
+2026-11-22T13:34:10-06:00 hostname kernel: amdgpu 0000:c2:00.0:  Process java pid 1563026 thread java:cs0 pid 1563333
+2026-11-22T13:34:10-06:00 hostname kernel: amdgpu 0000:c2:00.0: Starting gfx_0.0.0 ring reset
+2026-11-22T13:34:12-06:00 hostname kernel: amdgpu 0000:c2:00.0: MES failed to respond to msg=RESET
+2026-11-22T13:34:12-06:00 hostname kernel: amdgpu 0000:c2:00.0: failed to reset legacy queue
+2026-11-22T13:34:12-06:00 hostname kernel: amdgpu 0000:c2:00.0: Ring gfx_0.0.0 reset failed
+2026-11-22T13:34:12-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU reset begin!. Source:  1
+2026-11-22T13:34:14-06:00 hostname kernel: amdgpu 0000:c2:00.0: MES failed to respond to msg=REMOVE_QUEUE
+2026-11-22T13:34:14-06:00 hostname kernel: amdgpu 0000:c2:00.0: failed to unmap legacy queue
+2026-11-22T13:34:16-06:00 hostname kernel: amdgpu 0000:c2:00.0: MES failed to respond to msg=REMOVE_QUEUE
+2026-11-22T13:34:16-06:00 hostname kernel: amdgpu 0000:c2:00.0: failed to unmap legacy queue
+2026-11-22T13:34:16-06:00 hostname kernel: [drm:gfx_v11_0_hw_fini [amdgpu]] *ERROR* failed to halt cp gfx
+2026-11-22T13:34:16-06:00 hostname kernel: amdgpu 0000:c2:00.0: MODE2 reset
+2026-11-22T13:34:16-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU reset succeeded, trying to resume
+2026-11-22T13:34:16-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] PCIE GART of 512M enabled (table at 0x0000008000F00000).
+2026-11-22T13:34:16-06:00 hostname kernel: amdgpu 0000:c2:00.0: SMU is resuming...
+2026-11-22T13:34:16-06:00 hostname kernel: amdgpu 0000:c2:00.0: SMU is resumed successfully!
+2026-11-22T13:34:16-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] DMUB hardware initialized: version=0x09005700
+2026-11-22T13:34:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring gfx_0.0.0 uses VM inv eng 0 on hub 0
+2026-11-22T13:34:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring gfx_0.1.0 uses VM inv eng 1 on hub 0
+2026-11-22T13:34:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.0.0 uses VM inv eng 4 on hub 0
+2026-11-22T13:34:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.1.0 uses VM inv eng 6 on hub 0
+2026-11-22T13:34:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.2.0 uses VM inv eng 7 on hub 0
+2026-11-22T13:34:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.3.0 uses VM inv eng 8 on hub 0
+2026-11-22T13:34:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.0.1 uses VM inv eng 9 on hub 0
+2026-11-22T13:34:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.1.1 uses VM inv eng 10 on hub 0
+2026-11-22T13:34:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.2.1 uses VM inv eng 11 on hub 0
+2026-11-22T13:34:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.3.1 uses VM inv eng 12 on hub 0
+2026-11-22T13:34:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring sdma0 uses VM inv eng 13 on hub 0
+2026-11-22T13:34:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring vcn_unified_0 uses VM inv eng 0 on hub 8
+2026-11-22T13:34:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring vcn_unified_1 uses VM inv eng 1 on hub 8
+2026-11-22T13:34:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring jpeg_dec_0 uses VM inv eng 4 on hub 8
+2026-11-22T13:34:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring jpeg_dec_1 uses VM inv eng 6 on hub 8
+2026-11-22T13:34:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring mes_kiq_3.1.0 uses VM inv eng 14 on hub 0
+2026-11-22T13:34:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring vpe uses VM inv eng 7 on hub 8
+2026-11-22T13:34:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU reset(1) succeeded!
+2026-11-22T13:34:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] device wedged, but no recovery needed
+--
+2026-11-22T13:40:51-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] AMDGPU device coredump file has been created
+2026-11-22T13:40:51-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] Check your /sys/class/drm/card1/device/devcoredump/data
+2026-11-22T13:40:51-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring gfx_0.0.0 timeout, signaled seq=40222578, emitted seq=40222580
+2026-11-22T13:40:51-06:00 hostname kernel: amdgpu 0000:c2:00.0:  Process java pid 1576822 thread java:cs0 pid 1577124
+2026-11-22T13:40:51-06:00 hostname kernel: amdgpu 0000:c2:00.0: Starting gfx_0.0.0 ring reset
+2026-11-22T13:40:53-06:00 hostname kernel: amdgpu 0000:c2:00.0: MES failed to respond to msg=RESET
+2026-11-22T13:40:53-06:00 hostname kernel: amdgpu 0000:c2:00.0: failed to reset legacy queue
+2026-11-22T13:40:53-06:00 hostname kernel: amdgpu 0000:c2:00.0: Ring gfx_0.0.0 reset failed
+2026-11-22T13:40:53-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU reset begin!. Source:  1
+2026-11-22T13:40:55-06:00 hostname kernel: amdgpu 0000:c2:00.0: MES failed to respond to msg=REMOVE_QUEUE
+2026-11-22T13:40:55-06:00 hostname kernel: amdgpu 0000:c2:00.0: failed to unmap legacy queue
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: MES failed to respond to msg=REMOVE_QUEUE
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: failed to unmap legacy queue
+2026-11-22T13:40:57-06:00 hostname kernel: [drm:gfx_v11_0_hw_fini [amdgpu]] *ERROR* failed to halt cp gfx
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: MODE2 reset
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU reset succeeded, trying to resume
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] PCIE GART of 512M enabled (table at 0x0000008000F00000).
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: SMU is resuming...
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: SMU is resumed successfully!
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] DMUB hardware initialized: version=0x09005700
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring gfx_0.0.0 uses VM inv eng 0 on hub 0
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring gfx_0.1.0 uses VM inv eng 1 on hub 0
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.0.0 uses VM inv eng 4 on hub 0
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.1.0 uses VM inv eng 6 on hub 0
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.2.0 uses VM inv eng 7 on hub 0
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.3.0 uses VM inv eng 8 on hub 0
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.0.1 uses VM inv eng 9 on hub 0
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.1.1 uses VM inv eng 10 on hub 0
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.2.1 uses VM inv eng 11 on hub 0
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.3.1 uses VM inv eng 12 on hub 0
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring sdma0 uses VM inv eng 13 on hub 0
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring vcn_unified_0 uses VM inv eng 0 on hub 8
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring vcn_unified_1 uses VM inv eng 1 on hub 8
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring jpeg_dec_0 uses VM inv eng 4 on hub 8
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring jpeg_dec_1 uses VM inv eng 6 on hub 8
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring mes_kiq_3.1.0 uses VM inv eng 14 on hub 0
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring vpe uses VM inv eng 7 on hub 8
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU reset(2) succeeded!
+2026-11-22T13:40:57-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] device wedged, but no recovery needed
+--
+2026-11-22T14:58:42-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] AMDGPU device coredump file has been created
+2026-11-22T14:58:42-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] Check your /sys/class/drm/card1/device/devcoredump/data
+2026-11-22T14:58:42-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring gfx_0.1.0 timeout, signaled seq=6702185, emitted seq=6702186
+2026-11-22T14:58:42-06:00 hostname kernel: amdgpu 0000:c2:00.0:  Process kwin_wayland pid 3954 thread kwin_wayla:cs0 pid 4037
+2026-11-22T14:58:42-06:00 hostname kernel: amdgpu 0000:c2:00.0: Starting gfx_0.1.0 ring reset
+2026-11-22T14:58:44-06:00 hostname kernel: amdgpu 0000:c2:00.0: MES failed to respond to msg=RESET
+2026-11-22T14:58:44-06:00 hostname kernel: amdgpu 0000:c2:00.0: failed to reset legacy queue
+2026-11-22T14:58:44-06:00 hostname kernel: amdgpu 0000:c2:00.0: Ring gfx_0.1.0 reset failed
+2026-11-22T14:58:44-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU reset begin!. Source:  1
+2026-11-22T14:58:46-06:00 hostname kernel: amdgpu 0000:c2:00.0: MES failed to respond to msg=REMOVE_QUEUE
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: failed to unmap legacy queue
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: MES failed to respond to msg=REMOVE_QUEUE
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: failed to unmap legacy queue
+2026-11-22T14:58:49-06:00 hostname kernel: [drm:gfx_v11_0_hw_fini [amdgpu]] *ERROR* failed to halt cp gfx
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: MODE2 reset
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU reset succeeded, trying to resume
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] PCIE GART of 512M enabled (table at 0x0000008000F00000).
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: SMU is resuming...
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: SMU is resumed successfully!
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] DMUB hardware initialized: version=0x09005700
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring gfx_0.0.0 uses VM inv eng 0 on hub 0
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring gfx_0.1.0 uses VM inv eng 1 on hub 0
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.0.0 uses VM inv eng 4 on hub 0
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.1.0 uses VM inv eng 6 on hub 0
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.2.0 uses VM inv eng 7 on hub 0
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.3.0 uses VM inv eng 8 on hub 0
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.0.1 uses VM inv eng 9 on hub 0
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.1.1 uses VM inv eng 10 on hub 0
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.2.1 uses VM inv eng 11 on hub 0
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring comp_1.3.1 uses VM inv eng 12 on hub 0
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring sdma0 uses VM inv eng 13 on hub 0
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring vcn_unified_0 uses VM inv eng 0 on hub 8
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring vcn_unified_1 uses VM inv eng 1 on hub 8
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring jpeg_dec_0 uses VM inv eng 4 on hub 8
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring jpeg_dec_1 uses VM inv eng 6 on hub 8
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring mes_kiq_3.1.0 uses VM inv eng 14 on hub 0
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring vpe uses VM inv eng 7 on hub 8
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU reset(3) succeeded!
+2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] device wedged, but no recovery needed

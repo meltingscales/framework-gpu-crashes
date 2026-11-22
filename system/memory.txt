@@ -1,0 +1,2 @@
+mem_info_vram_total 536870912
+mem_info_gtt_total 67151302656

@@ -1,0 +1,46 @@
+# Framework Desktop GPU crashes (Radeon 8060S / Strix Halo)
+
+Evidence for recurring amdgpu GPU hangs on a Framework Desktop (Ryzen AI Max 300, Radeon 8060S, gfx1151).
+
+## Hardware / software
+
+- Framework Desktop, board A6, BIOS 03.05 (2026-01-21)
+- Kernel: 7.3.5-1-cachyos, `amdgpu.gpu_recovery=1`
+- linux-firmware 20261019, Mesa 26.3.1
+- VRAM carve-out 512 MiB, GTT ~62.5 GiB
+
+See `system/` for full details.
+
+## Observed events (boot started 2026-11-20)
+
+| Time (CST)          | Ring       | Process                  | Result |
+|---------------------|------------|--------------------------|--------|
+| 2026-11-22 13:34:10 | gfx_0.0.0  | java (modded Minecraft)  | GPU reset, recovered |
+| 2026-11-22 13:40:51 | gfx_0.0.0  | java (modded Minecraft)  | GPU reset(2), recovered |
+| 2026-11-22 14:58:42 | gfx_0.1.0  | kwin_wayland             | Ring reset failed, MODE2 reset(3), recovered |
+
+Key failure signature on the 14:58 event:
+
+```
+ring gfx_0.1.0 timeout, signaled seq=6702185, emitted seq=6702186
+MES failed to respond to msg=RESET
+failed to reset legacy queue
+MES failed to respond to msg=REMOVE_QUEUE
+[drm:gfx_v11_0_hw_fini [amdgpu]] *ERROR* failed to halt cp gfx
+MODE2 reset
+```
+
+Per-queue ring reset fails because the MES firmware stops responding, forcing a full MODE2 GPU reset.
+
+## Files
+
+- `logs/gpu-hang-events.log` - context around each ring timeout
+- `logs/kernel-amdgpu-boot0.log` - all amdgpu/drm kernel lines for the current boot
+- `system/` - kernel, packages, DMI, lspci, memory info
+
+## Next steps
+
+- [ ] Update to Mesa 26.3.1-5 and linux-cachyos 7.3.5-2 (pending), retest
+- [ ] Capture devcoredump on next hang: `sudo cp /sys/class/drm/card1/device/devcoredump/data logs/devcoredump-$(date +%FT%H-%M).txt`
+- [ ] Test Minecraft without shader pack to see if hangs stop
+- [ ] Report upstream at https://gitlab.freedesktop.org/drm/amd/-/issues if it persists
