@@ -40,10 +40,20 @@ Per-queue ring reset fails because the MES firmware stops responding, forcing a 
 
 ## Next steps
 
-- [ ] Update to Mesa 26.3.1-5 and linux-cachyos 7.3.5-2 (pending), retest
+- [ ] Update to Mesa 26.3.1-5 and linux-cachyos 7.3.5-2 (pending, not expected to help; see below)
 - [ ] Capture devcoredump on next hang (see below)
 - [ ] Test Minecraft without shader pack to see if hangs stop
 - [ ] Report upstream at https://gitlab.freedesktop.org/drm/amd/-/issues if it persists
+
+## Pending updates reviewed (2026-11-22)
+
+None of the pending updates address this hang.
+
+- **linux-cachyos 7.3.5-1 to 7.3.5-2:** the CachyOS patch tag diff (`cachyos-7.3.5-1...cachyos-7.3.5-2`) is a single kbuild commit for Rust (`kbuild: rust: support stabilized flag -Cprofile-sample-use`). No amdgpu changes.
+- **mesa 26.3.1-1 to 26.3.1-5 (CachyOS):** packaging changes (venus-protocol now a system dependency, `panfrost-virtio` enabled) plus two patches: a panfrost type fix and a revert of "mesa: don't advertise APIs that are not built" (mesa work item 16934). No radeonsi or RADV changes.
+- **linux-firmware:** installed 20261019 is the newest packaged version. Upstream linux-firmware has no new GC 11.5.1 (gfx1151) firmware since then; the November amdgpu commits are for other chips (GC 11.7.x, PSP 15, VCN 5.3, etc.).
+
+The failing component in the 14:58 event is the MES firmware, so a real fix most likely needs new GC 11.5.1 firmware from AMD.
 
 ## Capturing the devcoredump
 
