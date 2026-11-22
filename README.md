@@ -40,7 +40,7 @@ Per-queue ring reset fails because the MES firmware stops responding, forcing a 
 
 ## Next steps
 
-- [ ] Update to Mesa 26.3.1-5 and linux-cachyos 7.3.5-2 (pending, not expected to help; see below)
+- [x] Update to Mesa 26.3.1-5 and linux-cachyos 7.3.5-2 (done 2026-11-22; see "After updating" below)
 - [ ] Capture devcoredump on next hang (see below)
 - [ ] Test Minecraft without shader pack to see if hangs stop
 - [ ] Report upstream at https://gitlab.freedesktop.org/drm/amd/-/issues if it persists
@@ -54,6 +54,15 @@ None of the pending updates address this hang.
 - **linux-firmware:** installed 20261019 is the newest packaged version. Upstream linux-firmware has no new GC 11.5.1 (gfx1151) firmware since then; the November amdgpu commits are for other chips (GC 11.7.x, PSP 15, VCN 5.3, etc.).
 
 The failing component in the 14:58 event is the MES firmware, so a real fix most likely needs new GC 11.5.1 firmware from AMD.
+
+## After updating (boot started 2026-11-22 15:19)
+
+Installed: linux-cachyos 7.3.5-2, mesa 26.3.1-5, linux-firmware 20261019 (unchanged).
+
+- 16:38: the first Minecraft launch froze during mod construction. A Java thread dump showed a deadlock between two `modloading-worker` threads (Mixin's `MixinLaunchPluginLegacy` lock against a class-loader lock). This was a modloader race, not a GPU problem: CPU and GPU were idle and the kernel logged no amdgpu errors. Relaunching fixed it.
+- Around 16:50 to 18:00: modded Minecraft (Exosphere 2) ran for over an hour with no amdgpu ring timeouts or resets.
+
+Neither update changed amdgpu code or GC 11.5.1 firmware, and earlier hangs were sometimes hours apart, so one clean session does not prove a fix. Keep watching.
 
 ## Capturing the devcoredump
 
