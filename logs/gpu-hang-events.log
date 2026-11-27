@@ -117,3 +117,73 @@
 2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring vpe uses VM inv eng 7 on hub 8
 2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU reset(3) succeeded!
 2026-11-22T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] device wedged, but no recovery needed
+
+# Boot 2026-11-25 10:34 (linux-cachyos 7.3.5-2, mesa 26.3.1-5)
+2026-11-26T21:45:11-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] AMDGPU device coredump file has been created
+2026-11-26T21:45:11-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] Check your /sys/class/drm/card1/device/devcoredump/data
+2026-11-26T21:45:11-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring gfx_0.1.0 timeout, signaled seq=29256748, emitted seq=29256750
+2026-11-26T21:45:11-06:00 hostname kernel: amdgpu 0000:c2:00.0:  Process kwin_wayland pid 3657 thread kwin_wayla:cs0 pid 3742
+2026-11-26T21:45:11-06:00 hostname kernel: amdgpu 0000:c2:00.0: Starting gfx_0.1.0 ring reset
+2026-11-26T21:45:13-06:00 hostname kernel: amdgpu 0000:c2:00.0: MES failed to respond to msg=RESET
+2026-11-26T21:45:13-06:00 hostname kernel: amdgpu 0000:c2:00.0: failed to reset legacy queue
+2026-11-26T21:45:13-06:00 hostname kernel: amdgpu 0000:c2:00.0: Ring gfx_0.1.0 reset failed
+2026-11-26T21:45:13-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU reset begin!. Source:  1
+2026-11-26T21:45:15-06:00 hostname kernel: amdgpu 0000:c2:00.0: MES failed to respond to msg=REMOVE_QUEUE
+2026-11-26T21:45:15-06:00 hostname kernel: amdgpu 0000:c2:00.0: failed to unmap legacy queue
+2026-11-26T21:45:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: MES failed to respond to msg=REMOVE_QUEUE
+2026-11-26T21:45:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: failed to unmap legacy queue
+2026-11-26T21:45:17-06:00 hostname kernel: [drm:gfx_v11_0_hw_fini [amdgpu]] *ERROR* failed to halt cp gfx
+2026-11-26T21:45:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: MODE2 reset
+2026-11-26T21:45:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU reset succeeded, trying to resume
+2026-11-26T21:45:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring mes_kiq_3.1.0 uses VM inv eng 14 on hub 0
+2026-11-26T21:45:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU reset(1) succeeded!
+2026-11-26T21:45:17-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] device wedged, but no recovery needed
+2026-11-27T11:48:56-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] AMDGPU device coredump file has been created
+2026-11-27T11:48:56-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] Check your /sys/class/drm/card1/device/devcoredump/data
+2026-11-27T11:48:56-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring gfx_0.1.0 timeout, signaled seq=36571674, emitted seq=36571676
+2026-11-27T11:48:56-06:00 hostname kernel: amdgpu 0000:c2:00.0:  Process kwin_wayland pid 3657 thread kwin_wayla:cs0 pid 3742
+2026-11-27T11:48:56-06:00 hostname kernel: amdgpu 0000:c2:00.0: Starting gfx_0.1.0 ring reset
+2026-11-27T11:48:58-06:00 hostname kernel: amdgpu 0000:c2:00.0: MES failed to respond to msg=RESET
+2026-11-27T11:48:58-06:00 hostname kernel: amdgpu 0000:c2:00.0: failed to reset legacy queue
+2026-11-27T11:48:58-06:00 hostname kernel: amdgpu 0000:c2:00.0: Ring gfx_0.1.0 reset failed
+2026-11-27T11:48:58-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU reset begin!. Source:  1
+2026-11-27T11:49:02-06:00 hostname kernel: amdgpu 0000:c2:00.0: MES failed to respond to msg=REMOVE_QUEUE
+2026-11-27T11:49:02-06:00 hostname kernel: amdgpu 0000:c2:00.0: failed to unmap legacy queue
+2026-11-27T11:49:02-06:00 hostname kernel: amdgpu 0000:c2:00.0: MES failed to respond to msg=REMOVE_QUEUE
+2026-11-27T11:49:02-06:00 hostname kernel: amdgpu 0000:c2:00.0: failed to unmap legacy queue
+2026-11-27T11:49:02-06:00 hostname kernel: [drm:gfx_v11_0_hw_fini [amdgpu]] *ERROR* failed to halt cp gfx
+2026-11-27T11:49:02-06:00 hostname kernel: amdgpu 0000:c2:00.0: MODE2 reset
+2026-11-27T11:49:02-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU reset succeeded, trying to resume
+2026-11-27T11:49:08-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring mes_kiq_3.1.0 uses VM inv eng 14 on hub 0
+2026-11-27T11:49:08-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU reset(2) succeeded!
+2026-11-27T11:49:08-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] device wedged, but no recovery needed
+2026-11-27T12:49:30-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] AMDGPU device coredump file has been created
+2026-11-27T12:49:30-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] Check your /sys/class/drm/card1/device/devcoredump/data
+2026-11-27T12:49:30-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring gfx_0.1.0 timeout, signaled seq=39774023, emitted seq=39774025
+2026-11-27T12:49:30-06:00 hostname kernel: amdgpu 0000:c2:00.0:  Process kwin_wayland pid 3657 thread kwin_wayla:cs0 pid 3742
+2026-11-27T12:49:30-06:00 hostname kernel: amdgpu 0000:c2:00.0: Starting gfx_0.1.0 ring reset
+2026-11-27T12:49:32-06:00 hostname kernel: amdgpu 0000:c2:00.0: MES failed to respond to msg=RESET
+2026-11-27T12:49:32-06:00 hostname kernel: amdgpu 0000:c2:00.0: failed to reset legacy queue
+2026-11-27T12:49:32-06:00 hostname kernel: amdgpu 0000:c2:00.0: Ring gfx_0.1.0 reset failed
+2026-11-27T12:49:32-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU reset begin!. Source:  1
+2026-11-27T12:49:34-06:00 hostname kernel: amdgpu 0000:c2:00.0: MES failed to respond to msg=REMOVE_QUEUE
+2026-11-27T12:49:34-06:00 hostname kernel: amdgpu 0000:c2:00.0: failed to unmap legacy queue
+2026-11-27T12:49:36-06:00 hostname kernel: amdgpu 0000:c2:00.0: MES failed to respond to msg=REMOVE_QUEUE
+2026-11-27T12:49:36-06:00 hostname kernel: amdgpu 0000:c2:00.0: failed to unmap legacy queue
+2026-11-27T12:49:36-06:00 hostname kernel: [drm:gfx_v11_0_hw_fini [amdgpu]] *ERROR* failed to halt cp gfx
+2026-11-27T12:49:36-06:00 hostname kernel: amdgpu 0000:c2:00.0: MODE2 reset
+2026-11-27T12:49:36-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU reset succeeded, trying to resume
+2026-11-27T12:49:37-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm:amdgpu_ring_test_helper [amdgpu]] *ERROR* ring mes_kiq_3.1.0 test failed (-110)
+2026-11-27T12:49:37-06:00 hostname kernel: amdgpu 0000:c2:00.0: resume of IP block <gfx_v11_0> failed -110
+2026-11-27T12:49:37-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU reset end with ret = -110
+2026-11-27T12:49:37-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU Recovery Failed: -110
+2026-11-27T12:49:37-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] AMDGPU device coredump file has been created
+2026-11-27T12:49:37-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] Check your /sys/class/drm/card1/device/devcoredump/data
+2026-11-27T12:49:37-06:00 hostname kernel: amdgpu 0000:c2:00.0: ring gfx_0.0.0 timeout, signaled seq=51987276, emitted seq=51987276
+2026-11-27T12:49:37-06:00 hostname kernel: amdgpu 0000:c2:00.0:  Process java pid 3821379 thread java:cs0 pid 3821588
+2026-11-27T12:49:37-06:00 hostname kernel: amdgpu 0000:c2:00.0: Starting gfx_0.0.0 ring reset
+2026-11-27T12:49:39-06:00 hostname kernel: amdgpu 0000:c2:00.0: MES failed to respond to msg=RESET
+2026-11-27T12:49:39-06:00 hostname kernel: amdgpu 0000:c2:00.0: failed to reset legacy queue
+2026-11-27T12:49:39-06:00 hostname kernel: amdgpu 0000:c2:00.0: Ring gfx_0.0.0 reset failed
+2026-11-27T12:49:39-06:00 hostname kernel: amdgpu 0000:c2:00.0: GPU reset begin!. Source:  1
+2026-11-27T12:49:42-06:00 hostname kernel: amdgpu 0000:c2:00.0: [drm] *ERROR* [CRTC:438:crtc-0] flip_done timed out

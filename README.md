@@ -41,9 +41,10 @@ Per-queue ring reset fails because the MES firmware stops responding, forcing a 
 ## Next steps
 
 - [x] Update to Mesa 26.3.1-5 and linux-cachyos 7.3.5-2 (done 2026-11-22; see "After updating" below)
-- [ ] Capture devcoredump on next hang (see below)
+- [x] Capture devcoredump on next hang (three captured 2026-11-26/27, in `logs/devcoredumps/`)
+- [ ] On the next hang, boot linux-cachyos-lts 6.18.64-1 (already installed) to test whether this is a 7.3 regression
 - [ ] Test Minecraft without shader pack to see if hangs stop
-- [ ] Report upstream at https://gitlab.freedesktop.org/drm/amd/-/issues if it persists
+- [ ] Report upstream at https://gitlab.freedesktop.org/drm/amd/-/issues with the devcoredumps (it persists after the updates)
 
 ## Pending updates reviewed (2026-11-22)
 
@@ -63,6 +64,26 @@ Installed: linux-cachyos 7.3.5-2, mesa 26.3.1-5, linux-firmware 20261019 (unchan
 - Around 16:50 to 18:00: modded Minecraft (Exosphere 2) ran for over an hour with no amdgpu ring timeouts or resets.
 
 Neither update changed amdgpu code or GC 11.5.1 firmware, and earlier hangs were sometimes hours apart, so one clean session does not prove a fix. Keep watching.
+
+## Hangs continue after updating (boot started 2026-11-25 10:34)
+
+Same versions as above. Three hangs in about 50 hours of uptime, all with devcoredumps (`logs/devcoredumps/`) and kernel lines in `logs/gpu-hang-events.log`:
+
+| Time | Ring | Process named | Result |
+|---|---|---|---|
+| 2026-11-26 21:45 | gfx_0.1.0 | kwin_wayland | MES RESET failed, MODE2 reset recovered |
+| 2026-11-27 11:48 | gfx_0.1.0 | kwin_wayland | MES RESET failed, MODE2 reset recovered |
+| 2026-11-27 12:49 | gfx_0.1.0, then gfx_0.0.0 | kwin_wayland, then java (Minecraft) | MODE2 reset did not bring MES back (`ring mes_kiq_3.1.0 test failed (-110)`, `GPU Recovery Failed: -110`); hard reboot needed |
+
+Every event follows the same sequence: ring timeout, `MES failed to respond to msg=RESET`, queue reset fails, full GPU reset. The process the log names is whoever had work on the ring when the timeout fired. Once MES stops responding, both gfx queues stall, which is why KWin's high-priority queue (gfx_0.1.0) appears as often as Minecraft. The failing component is still the MES firmware (MES fw 0x96, MES_KIQ fw 0x75).
+
+No real page fault: each dump's "[gfxhub] Page fault observed" section shows address 0x0 and status 0x0, and the kernel log has no page-fault lines. So this is not the IOMMU page-fault variant that `amd_iommu=off` works around ([ROCm/TheRock #9271](https://github.com/ROCm/TheRock/issues/9271)).
+
+Related reports:
+- [amd-gfx: REGRESSION 7.3-rc1, gfx1150](http://www.mail-archive.com/amd-gfx@lists.freedesktop.org/msg150591.html): the same gfx_0.1.0 timeout followed by a failed MES RESET. This makes a 7.3 kernel regression plausible.
+- [Framework Community: Strix Halo gfx ring timeout under mundane GL load](https://community.frame.work/t/strix-halo-gfx1151-gfx-ring-timeout-under-mundane-gl-load/82310): the same symptom. That user found `amdgpu.mes=0` changed nothing.
+
+Plan: on the next hang, boot linux-cachyos-lts 6.18.64-1 (already installed) and keep 7.3.5 as a fallback entry. If hangs stop on 6.18, report it as a 7.3 regression.
 
 ## Capturing the devcoredump
 
