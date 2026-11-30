@@ -42,7 +42,8 @@ Per-queue ring reset fails because the MES firmware stops responding, forcing a 
 
 - [x] Update to Mesa 26.3.1-5 and linux-cachyos 7.3.5-2 (done 2026-11-22; see "After updating" below)
 - [x] Capture devcoredump on next hang (three captured 2026-11-26/27, in `logs/devcoredumps/`)
-- [ ] On the next hang, boot linux-cachyos-lts 6.18.64-1 (already installed) to test whether this is a 7.3 regression
+- [x] Boot linux-cachyos-lts 6.18.64-1 to test whether this is a 7.3 regression (running since 2026-11-28; clean so far, see "LTS kernel" below)
+- [ ] If LTS stays clean for a few more days, file the upstream report as a 7.3 regression
 - [ ] Test Minecraft without shader pack to see if hangs stop
 - [ ] Report upstream at https://gitlab.freedesktop.org/drm/amd/-/issues with the devcoredumps (it persists after the updates)
 
@@ -84,6 +85,16 @@ Related reports:
 - [Framework Community: Strix Halo gfx ring timeout under mundane GL load](https://community.frame.work/t/strix-halo-gfx1151-gfx-ring-timeout-under-mundane-gl-load/82310): the same symptom. That user found `amdgpu.mes=0` changed nothing.
 
 Plan: on the next hang, boot linux-cachyos-lts 6.18.64-1 (already installed) and keep 7.3.5 as a fallback entry. If hangs stop on 6.18, report it as a 7.3 regression.
+
+## LTS kernel (boot started 2026-11-28 14:20)
+
+Installed: linux-cachyos-lts 6.18.64-1. Mesa 26.3.1-5 and linux-firmware 20261019 unchanged, so the only difference from the hanging setup is the kernel.
+
+- 2026-11-28: about 2 hours of modded Minecraft, no amdgpu errors.
+- 2026-11-29: about 5 hours of modded Minecraft while recording video (which also loads the VCN encoder), no amdgpu errors.
+- As of 2026-11-29 18:09: about 28 hours of uptime with no ring timeouts, resets or devcoredumps.
+
+This is promising but not yet conclusive. On 7.3.5 the first hang came about 35 hours after boot, so 28 clean hours is within the range where 7.3 was also clean. The heavier load on LTS (long Minecraft sessions plus video encoding) counts in its favor. If it stays clean for a few more days, report to drm/amd that 7.3.5 hangs and 6.18.64 does not, with the devcoredumps attached.
 
 ## Capturing the devcoredump
 
