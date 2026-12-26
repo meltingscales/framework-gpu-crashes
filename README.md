@@ -2,6 +2,16 @@
 
 Evidence for recurring amdgpu GPU hangs on a Framework Desktop (Ryzen AI Max 300, Radeon 8060S, gfx1151).
 
+## Summary: likely root causes (as of 2026-12-26)
+
+There were two separate problems.
+
+**1. GPU hangs (November): most likely a regression in the 7.3 kernel.**
+On linux-cachyos 7.3.5 the MES firmware stopped responding three times in about two days (ring timeout, `MES failed to respond to msg=RESET`, full GPU reset), and the last event did not recover. On linux-cachyos-lts 6.18, with the same Mesa and initially the same firmware, there were no hangs and no devcoredumps for four weeks. Since only the kernel changed, 7.3's amdgpu code most likely triggers the MES failure. A similar 7.3-rc1 regression has been reported for gfx1150. Confidence: fairly high that 7.3 triggers it. The exact cause in the code is unknown. Workaround: run linux-cachyos-lts. See "Hangs continue after updating" and "LTS kernel".
+
+**2. Stutter and a dark primary monitor (2026-12-26): most likely the monitor's own controller got stuck.**
+The DisplayPort monitor kept dropping and re-requesting the link about every 19 seconds, and each retrain stalled KWin's page flips for 1 to 3 seconds. Lowering the refresh rate did not help. Unplugging the monitor's power fixed it immediately, with no change on the PC. The 2026-12-22 update (kernel, display firmware, KWin) is a possible trigger but is not proven. Confidence: medium. Hotplug events continued after the power cycle, just without stalls. Workaround: power-cycle the monitor at the wall. See "DisplayPort link drops".
+
 ## Hardware / software
 
 - Framework Desktop, board A6, BIOS 03.05 (2026-01-21)
