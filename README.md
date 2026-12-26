@@ -43,7 +43,8 @@ Per-queue ring reset fails because the MES firmware stops responding, forcing a 
 - [x] Update to Mesa 26.3.1-5 and linux-cachyos 7.3.5-2 (done 2026-11-22; see "After updating" below)
 - [x] Capture devcoredump on next hang (three captured 2026-11-26/27, in `logs/devcoredumps/`)
 - [x] Boot linux-cachyos-lts 6.18.64-1 to test whether this is a 7.3 regression (running since 2026-11-28; clean so far, see "LTS kernel" below)
-- [ ] If LTS stays clean for a few more days, file the upstream report as a 7.3 regression
+- [ ] File the upstream report as a 7.3 regression (LTS had no MES hangs 2026-11-28 to 2026-12-26, see "LTS kernel")
+- [ ] If the DP-4 link drops return, roll back linux-firmware-amdgpu to 20261019 (see "DisplayPort link drops")
 - [ ] Test Minecraft without shader pack to see if hangs stop
 - [ ] Report upstream at https://gitlab.freedesktop.org/drm/amd/-/issues with the devcoredumps (it persists after the updates)
 
@@ -95,6 +96,40 @@ Installed: linux-cachyos-lts 6.18.64-1. Mesa 26.3.1-5 and linux-firmware 2026101
 - As of 2026-11-29 18:09: about 28 hours of uptime with no ring timeouts, resets or devcoredumps.
 
 This is promising but not yet conclusive. On 7.3.5 the first hang came about 35 hours after boot, so 28 clean hours is within the range where 7.3 was also clean. The heavier load on LTS (long Minecraft sessions plus video encoding) counts in its favor. If it stays clean for a few more days, report to drm/amd that 7.3.5 hangs and 6.18.64 does not, with the devcoredumps attached.
+
+### Update (2026-12-26)
+
+No amdgpu devcoredumps were written between 2026-11-28 and 2026-12-26 while running LTS (6.18.64, then 6.18.66, then 6.18.69). The udev rule still works: it captured an unrelated MediaTek Bluetooth firmware dump on 2026-12-24. So the MES hang has not recurred on 6.18. The kernel log for most of that period is gone (see "Journal size" below), so the devcoredumps are the only evidence.
+
+## DisplayPort link drops (2026-12-26)
+
+A different problem from the MES hang. Symptoms: extreme stuttering, flickering, and the primary monitor not turning on.
+
+Setup: linux-cachyos-lts 6.18.69-1, mesa 26.3.2-3, kwin 6.8.4, linux-firmware 20261124. All four were updated together on 2026-12-22. Primary monitor is DP-4, Acer XV272U W2, 2560x1440 at 240 Hz, 10 bits per color. Secondary is HDMI-A-1, ASUS VA279HG.
+
+Evidence (`logs/dp-link-drops-2026-12-26.log`):
+- DP-4 disconnected and reconnected on a steady cycle of about 19 seconds (two hotplug events about 2 s apart each time), first at 14:24 and continuously from 14:44.
+- KWin logged `Pageflip timed out!` 13 to 58 times a minute, with frames arriving 1.1 to 3.2 s after the commit. That is the stutter.
+- The monitor stopped answering DDC/CI brightness commands (libddcutil error `-3007`) from 14:39.
+- A kernel worker `amdgpu_dm_hpd_rx_offload_wq` was in uninterruptible sleep. It handles DisplayPort short-pulse interrupts, which a monitor sends to report a lost link.
+- No amdgpu ring timeouts, GPU resets or devcoredumps. Not the MES hang.
+
+What was tried:
+- 240 Hz to 144 Hz: no change. Bandwidth was not the cause.
+- A Docker container restart loop (once a minute) was running at the same time. Its timing did not match the drops, so it is unrelated, but it floods the journal.
+- Unplugging the monitor's power for about 30 seconds (around 15:07): pageflip timeouts stopped immediately. DP-4 hotplug events still appeared every ~19 s for at least a few minutes afterwards, but without stalls.
+
+Interpretation: the monitor's scaler was stuck retrying the link, and a full power cycle cleared it. A front-panel power button does not always reset it. The Dec 22 update (new kernel, display firmware and KWin) may have triggered the stuck state, especially around sleep or resume. If the drops come back, test in this order: power-cycle the monitor; reseat or swap the DP cable or port; roll back the display firmware with `sudo pacman -U /var/cache/pacman/pkg/linux-firmware-amdgpu-1:20261019-1-any.pkg.tar.zst` and reboot; boot linux-cachyos 7.4.0 to compare kernels (6.18.66 is no longer in the package cache).
+
+## Journal size
+
+CachyOS ships `/usr/lib/systemd/journald.conf.d/00-journal-size.conf` with `SystemMaxUse=50M`. On this machine Docker, the firewall (UFW BLOCK lines) and Tailscale fill that in about a day, so earlier crashes are overwritten. To keep about a week:
+
+```
+sudo mkdir -p /etc/systemd/journald.conf.d
+printf '[Journal]\nSystemMaxUse=1G\n' | sudo tee /etc/systemd/journald.conf.d/99-size.conf
+sudo systemctl restart systemd-journald
+```
 
 ## Capturing the devcoredump
 

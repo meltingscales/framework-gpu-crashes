@@ -1,0 +1,1131 @@
+# 2026-12-26 DP-4 (Acer XV272U W2) link drops, boot started 14:23, linux-cachyos-lts 6.18.69-1
+# Filtered: KWin pageflip timeouts, powerdevil/libddcutil hotplug and DDC errors, amdgpu kernel errors
+2026-12-26T14:24:21-06:00 hostname org_kde_powerdevil[7293]: [  7525][ 20.793597]    prop_hotplug:    1
+2026-12-26T14:24:23-06:00 hostname org_kde_powerdevil[7293]: [  7525][ 22.847848]    prop_hotplug:    1
+2026-12-26T14:24:40-06:00 hostname org_kde_powerdevil[7293]: [ 10317][ 39.823351]    prop_hotplug:    1
+2026-12-26T14:24:42-06:00 hostname org_kde_powerdevil[7293]: [ 10317][ 41.902578]    prop_hotplug:    1
+2026-12-26T14:39:40-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: ddca_get_non_table_vcp_value -3007
+2026-12-26T14:39:42-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: ddca_set_non_table_vcp_value -3007
+2026-12-26T14:39:42-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 1000 milliseconds - attempt no. 1
+2026-12-26T14:39:45-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: ddca_get_non_table_vcp_value -3007
+2026-12-26T14:39:47-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: ddca_set_non_table_vcp_value -3007
+2026-12-26T14:39:47-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 2000 milliseconds - attempt no. 2
+2026-12-26T14:39:51-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: ddca_get_non_table_vcp_value -3007
+2026-12-26T14:39:53-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: ddca_set_non_table_vcp_value -3007
+2026-12-26T14:39:53-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 3000 milliseconds - attempt no. 3
+2026-12-26T14:39:58-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: ddca_get_non_table_vcp_value -3007
+2026-12-26T14:40:00-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: ddca_set_non_table_vcp_value -3007
+2026-12-26T14:44:41-06:00 hostname org_kde_powerdevil[7293]: [ 10872][1240.868034]    prop_hotplug:    1
+2026-12-26T14:44:51-06:00 hostname org_kde_powerdevil[7293]: [ 10872][1250.788770]    prop_hotplug:    1
+2026-12-26T14:45:02-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:02-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1342ms after the commit
+2026-12-26T14:45:04-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:04-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1317ms after the commit
+2026-12-26T14:45:05-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:05-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1367ms after the commit
+2026-12-26T14:45:08-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:08-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2092ms after the commit
+2026-12-26T14:45:11-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:12-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1342ms after the commit
+2026-12-26T14:45:14-06:00 hostname org_kde_powerdevil[7293]: [ 21137][1273.899332]    prop_hotplug:    1
+2026-12-26T14:45:16-06:00 hostname org_kde_powerdevil[7293]: [ 21137][1275.960250]    prop_hotplug:    1
+2026-12-26T14:45:20-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:21-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1547ms after the commit
+2026-12-26T14:45:23-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:23-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1367ms after the commit
+2026-12-26T14:45:23-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:24-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:24-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1793ms after the commit
+2026-12-26T14:45:24-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1334ms after the commit
+2026-12-26T14:45:28-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:29-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:30-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:31-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 3184ms after the commit
+2026-12-26T14:45:32-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:32-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1509ms after the commit
+2026-12-26T14:45:33-06:00 hostname org_kde_powerdevil[7293]: [ 22102][1292.845694]    prop_hotplug:    1
+2026-12-26T14:45:35-06:00 hostname org_kde_powerdevil[7293]: [ 22102][1294.920228]    prop_hotplug:    1
+2026-12-26T14:45:37-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:37-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1114ms after the commit
+2026-12-26T14:45:38-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:38-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1130ms after the commit
+2026-12-26T14:45:39-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:39-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:40-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:40-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:41-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:41-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:42-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:42-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:43-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:43-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:44-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:44-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:45-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 6059ms after the commit
+2026-12-26T14:45:45-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:46-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:46-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:47-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:47-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:48-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:48-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:49-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:49-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 10189ms after the commit
+2026-12-26T14:45:49-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 4117ms after the commit
+2026-12-26T14:45:50-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:51-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:51-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:51-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2055ms after the commit
+2026-12-26T14:45:51-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1834ms after the commit
+2026-12-26T14:45:52-06:00 hostname org_kde_powerdevil[7293]: [ 22755][1311.801377]    prop_hotplug:    1
+2026-12-26T14:45:54-06:00 hostname org_kde_powerdevil[7293]: [ 22755][1313.880081]    prop_hotplug:    1
+2026-12-26T14:45:55-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:45:56-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1132ms after the commit
+2026-12-26T14:46:03-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:46:04-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2159ms after the commit
+2026-12-26T14:46:09-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:46:10-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2017ms after the commit
+2026-12-26T14:46:11-06:00 hostname org_kde_powerdevil[7293]: [ 23290][1330.783456]    prop_hotplug:    1
+2026-12-26T14:46:13-06:00 hostname org_kde_powerdevil[7293]: [ 23290][1332.861311]    prop_hotplug:    1
+2026-12-26T14:46:29-06:00 hostname org_kde_powerdevil[7293]: [ 23474][1349.752712]    prop_hotplug:    1
+2026-12-26T14:46:32-06:00 hostname org_kde_powerdevil[7293]: [ 23474][1351.821062]    prop_hotplug:    1
+2026-12-26T14:46:35-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:46:35-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1155ms after the commit
+2026-12-26T14:46:49-06:00 hostname org_kde_powerdevil[7293]: [ 23974][1368.827691]    prop_hotplug:    1
+2026-12-26T14:47:12-06:00 hostname org_kde_powerdevil[7293]: [ 23974][1392.437383]    prop_hotplug:    1
+2026-12-26T14:47:16-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:47:17-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1827ms after the commit
+2026-12-26T14:47:29-06:00 hostname org_kde_powerdevil[7293]: [ 24172][1409.347998]    prop_hotplug:    1
+2026-12-26T14:47:31-06:00 hostname org_kde_powerdevil[7293]: [ 24172][1411.422019]    prop_hotplug:    1
+2026-12-26T14:47:48-06:00 hostname org_kde_powerdevil[7293]: [ 24585][1428.510849]    prop_hotplug:    1
+2026-12-26T14:47:50-06:00 hostname org_kde_powerdevil[7293]: [ 24585][1430.561969]    prop_hotplug:    1
+2026-12-26T14:47:59-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:47:59-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1067ms after the commit
+2026-12-26T14:48:07-06:00 hostname org_kde_powerdevil[7293]: [ 24879][1447.454744]    prop_hotplug:    1
+2026-12-26T14:48:09-06:00 hostname org_kde_powerdevil[7293]: [ 24879][1449.530936]    prop_hotplug:    1
+2026-12-26T14:48:12-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:48:12-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:48:13-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:48:13-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:48:14-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2293ms after the commit
+2026-12-26T14:48:14-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2294ms after the commit
+2026-12-26T14:48:16-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:48:16-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1135ms after the commit
+2026-12-26T14:48:26-06:00 hostname org_kde_powerdevil[7293]: [ 25084][1466.403418]    prop_hotplug:    1
+2026-12-26T14:48:28-06:00 hostname org_kde_powerdevil[7293]: [ 25084][1468.482162]    prop_hotplug:    1
+2026-12-26T14:48:34-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:48:35-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:48:35-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1360ms after the commit
+2026-12-26T14:48:35-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1813ms after the commit
+2026-12-26T14:48:37-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:48:37-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:48:37-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1147ms after the commit
+2026-12-26T14:48:37-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1143ms after the commit
+2026-12-26T14:48:45-06:00 hostname org_kde_powerdevil[7293]: [ 25484][1485.425718]    prop_hotplug:    1
+2026-12-26T14:48:47-06:00 hostname org_kde_powerdevil[7293]: [ 25484][1487.491750]    prop_hotplug:    1
+2026-12-26T14:48:50-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:48:50-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1151ms after the commit
+2026-12-26T14:48:57-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:48:57-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1133ms after the commit
+2026-12-26T14:49:01-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:49:01-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1591ms after the commit
+2026-12-26T14:49:05-06:00 hostname org_kde_powerdevil[7293]: [ 25643][1505.237672]    prop_hotplug:    1
+2026-12-26T14:49:07-06:00 hostname org_kde_powerdevil[7293]: [ 25643][1507.314277]    prop_hotplug:    1
+2026-12-26T14:49:24-06:00 hostname org_kde_powerdevil[7293]: [ 25738][1524.196019]    prop_hotplug:    1
+2026-12-26T14:49:26-06:00 hostname org_kde_powerdevil[7293]: [ 25738][1526.272188]    prop_hotplug:    1
+2026-12-26T14:49:29-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:49:29-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:49:29-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1603ms after the commit
+2026-12-26T14:49:29-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1609ms after the commit
+2026-12-26T14:49:36-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:49:37-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1826ms after the commit
+2026-12-26T14:49:43-06:00 hostname org_kde_powerdevil[7293]: [ 26128][1543.154505]    prop_hotplug:    1
+2026-12-26T14:49:45-06:00 hostname org_kde_powerdevil[7293]: [ 26128][1545.232247]    prop_hotplug:    1
+2026-12-26T14:49:48-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:49:48-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:49:48-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1383ms after the commit
+2026-12-26T14:49:48-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1384ms after the commit
+2026-12-26T14:49:49-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:49:50-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:49:50-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1584ms after the commit
+2026-12-26T14:49:50-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2051ms after the commit
+2026-12-26T14:49:53-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:49:53-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1133ms after the commit
+2026-12-26T14:50:02-06:00 hostname org_kde_powerdevil[7293]: [ 26275][1562.151517]    prop_hotplug:    1
+2026-12-26T14:50:04-06:00 hostname org_kde_powerdevil[7293]: [ 26275][1564.222222]    prop_hotplug:    1
+2026-12-26T14:50:21-06:00 hostname org_kde_powerdevil[7293]: [ 26457][1581.130002]    prop_hotplug:    1
+2026-12-26T14:50:23-06:00 hostname org_kde_powerdevil[7293]: [ 26457][1583.193146]    prop_hotplug:    1
+2026-12-26T14:50:31-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:50:31-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1383ms after the commit
+2026-12-26T14:50:40-06:00 hostname org_kde_powerdevil[7293]: [ 26858][1600.077505]    prop_hotplug:    1
+2026-12-26T14:50:42-06:00 hostname org_kde_powerdevil[7293]: [ 26858][1602.154297]    prop_hotplug:    1
+2026-12-26T14:50:45-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:50:46-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:50:46-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1359ms after the commit
+2026-12-26T14:50:46-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1140ms after the commit
+2026-12-26T14:50:49-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:50:49-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1084ms after the commit
+2026-12-26T14:50:59-06:00 hostname org_kde_powerdevil[7293]: [ 26979][1619.132480]    prop_hotplug:    1
+2026-12-26T14:51:01-06:00 hostname org_kde_powerdevil[7293]: [ 26979][1621.193127]    prop_hotplug:    1
+2026-12-26T14:51:06-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:06-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:06-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1151ms after the commit
+2026-12-26T14:51:06-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1160ms after the commit
+2026-12-26T14:51:10-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:10-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1133ms after the commit
+2026-12-26T14:51:14-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:14-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1147ms after the commit
+2026-12-26T14:51:18-06:00 hostname org_kde_powerdevil[7293]: [ 27062][1638.060014]    prop_hotplug:    1
+2026-12-26T14:51:20-06:00 hostname org_kde_powerdevil[7293]: [ 27062][1640.156830]    prop_hotplug:    1
+2026-12-26T14:51:22-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:22-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:23-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:23-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:24-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2518ms after the commit
+2026-12-26T14:51:24-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2521ms after the commit
+2026-12-26T14:51:25-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:25-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:26-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:26-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:27-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:27-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:28-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:28-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:29-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:29-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:30-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:30-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:31-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:31-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:32-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:32-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:33-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:33-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:34-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:34-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:35-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:35-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:35-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 11106ms after the commit
+2026-12-26T14:51:35-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 11110ms after the commit
+2026-12-26T14:51:37-06:00 hostname org_kde_powerdevil[7293]: [ 27500][1657.061050]    prop_hotplug:    1
+2026-12-26T14:51:39-06:00 hostname org_kde_powerdevil[7293]: [ 27500][1659.143033]    prop_hotplug:    1
+2026-12-26T14:51:43-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:43-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:44-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:44-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:51:44-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2029ms after the commit
+2026-12-26T14:51:44-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2036ms after the commit
+2026-12-26T14:51:56-06:00 hostname org_kde_powerdevil[7293]: [ 28243][1676.251628]    prop_hotplug:    1
+2026-12-26T14:51:58-06:00 hostname org_kde_powerdevil[7293]: [ 28243][1678.303973]    prop_hotplug:    1
+2026-12-26T14:52:15-06:00 hostname org_kde_powerdevil[7293]: [ 28349][1695.218256]    prop_hotplug:    1
+2026-12-26T14:52:17-06:00 hostname org_kde_powerdevil[7293]: [ 28349][1697.293238]    prop_hotplug:    1
+2026-12-26T14:52:22-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:23-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:23-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:24-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:24-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2517ms after the commit
+2026-12-26T14:52:24-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2063ms after the commit
+2026-12-26T14:52:25-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:25-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:26-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:26-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:27-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:27-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:28-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:28-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:29-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 4654ms after the commit
+2026-12-26T14:52:29-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 4659ms after the commit
+2026-12-26T14:52:31-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:31-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:32-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:32-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:33-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:33-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:34-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 3734ms after the commit
+2026-12-26T14:52:34-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 3279ms after the commit
+2026-12-26T14:52:34-06:00 hostname org_kde_powerdevil[7293]: [ 28713][1714.262907]    prop_hotplug:    1
+2026-12-26T14:52:36-06:00 hostname org_kde_powerdevil[7293]: [ 28713][1716.325117]    prop_hotplug:    1
+2026-12-26T14:52:39-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:39-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:40-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:40-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:40-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2076ms after the commit
+2026-12-26T14:52:40-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2300ms after the commit
+2026-12-26T14:52:41-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:41-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:42-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:42-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:43-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:43-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:44-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:44-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:45-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:45-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:46-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:46-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:47-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:47-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:48-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:48-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:49-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:49-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:50-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:50-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:51-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:51-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:52-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:52-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:53-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 12814ms after the commit
+2026-12-26T14:52:53-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 12817ms after the commit
+2026-12-26T14:52:53-06:00 hostname org_kde_powerdevil[7293]: [ 28846][1733.207018]    prop_hotplug:    1
+2026-12-26T14:52:55-06:00 hostname org_kde_powerdevil[7293]: [ 28846][1735.295404]    prop_hotplug:    1
+2026-12-26T14:52:57-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:58-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:58-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:52:59-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2307ms after the commit
+2026-12-26T14:52:59-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1834ms after the commit
+2026-12-26T14:53:00-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:00-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:01-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:01-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:02-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:02-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:03-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:03-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:04-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:04-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:05-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:05-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:06-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:06-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:07-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:07-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:08-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:08-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:09-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:09-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:10-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:10-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:11-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:11-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:12-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:12-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:12-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 13195ms after the commit
+2026-12-26T14:53:12-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 13193ms after the commit
+2026-12-26T14:53:12-06:00 hostname org_kde_powerdevil[7293]: [ 29037][1752.334509]    prop_hotplug:    1
+2026-12-26T14:53:14-06:00 hostname org_kde_powerdevil[7293]: [ 29037][1754.385004]    prop_hotplug:    1
+2026-12-26T14:53:18-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:18-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1383ms after the commit
+2026-12-26T14:53:19-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:19-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:20-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:20-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:21-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2301ms after the commit
+2026-12-26T14:53:21-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2307ms after the commit
+2026-12-26T14:53:22-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:22-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:23-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:23-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:23-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2314ms after the commit
+2026-12-26T14:53:23-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2317ms after the commit
+2026-12-26T14:53:31-06:00 hostname org_kde_powerdevil[7293]: [ 29218][1771.272689]    prop_hotplug:    1
+2026-12-26T14:53:33-06:00 hostname org_kde_powerdevil[7293]: [ 29218][1773.354639]    prop_hotplug:    1
+2026-12-26T14:53:41-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:41-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:42-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:42-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:43-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:43-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:44-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:44-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:45-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:45-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:46-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:46-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:47-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:47-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:48-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:48-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:49-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:49-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:50-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:50-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:53:50-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 10226ms after the commit
+2026-12-26T14:53:50-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 10231ms after the commit
+2026-12-26T14:53:50-06:00 hostname org_kde_powerdevil[7293]: [ 29608][1790.237759]    prop_hotplug:    1
+2026-12-26T14:53:52-06:00 hostname org_kde_powerdevil[7293]: [ 29608][1792.315140]    prop_hotplug:    1
+2026-12-26T14:54:07-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:07-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:07-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1140ms after the commit
+2026-12-26T14:54:07-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1145ms after the commit
+2026-12-26T14:54:08-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:09-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1076ms after the commit
+2026-12-26T14:54:09-06:00 hostname org_kde_powerdevil[7293]: [ 29744][1809.199625]    prop_hotplug:    1
+2026-12-26T14:54:11-06:00 hostname org_kde_powerdevil[7293]: [ 29744][1811.275009]    prop_hotplug:    1
+2026-12-26T14:54:14-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:14-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:15-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1384ms after the commit
+2026-12-26T14:54:15-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1385ms after the commit
+2026-12-26T14:54:16-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:17-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:17-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:18-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:18-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2779ms after the commit
+2026-12-26T14:54:18-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2301ms after the commit
+2026-12-26T14:54:19-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:20-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:20-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:21-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:21-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:22-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 3439ms after the commit
+2026-12-26T14:54:22-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2967ms after the commit
+2026-12-26T14:54:23-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:23-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:23-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1626ms after the commit
+2026-12-26T14:54:23-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1626ms after the commit
+2026-12-26T14:54:25-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:25-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:26-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1848ms after the commit
+2026-12-26T14:54:26-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1384ms after the commit
+2026-12-26T14:54:28-06:00 hostname org_kde_powerdevil[7293]: [ 29869][1828.160767]    prop_hotplug:    1
+2026-12-26T14:54:30-06:00 hostname org_kde_powerdevil[7293]: [ 29869][1830.233965]    prop_hotplug:    1
+2026-12-26T14:54:38-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:38-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:39-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:39-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:40-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:40-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:41-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:41-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:42-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:42-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:43-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 5535ms after the commit
+2026-12-26T14:54:43-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 5534ms after the commit
+2026-12-26T14:54:45-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:45-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:46-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:46-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:47-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:47-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:47-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 3078ms after the commit
+2026-12-26T14:54:47-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 3076ms after the commit
+2026-12-26T14:54:47-06:00 hostname org_kde_powerdevil[7293]: [ 30333][1847.335910]    prop_hotplug:    1
+2026-12-26T14:54:49-06:00 hostname org_kde_powerdevil[7293]: [ 30333][1849.394042]    prop_hotplug:    1
+2026-12-26T14:54:57-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:58-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:58-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:59-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:54:59-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:00-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:00-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:01-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:01-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:02-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:02-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:03-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:03-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:03-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 7402ms after the commit
+2026-12-26T14:55:03-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 6480ms after the commit
+2026-12-26T14:55:04-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:05-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:05-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:06-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:06-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2140ms after the commit
+2026-12-26T14:55:06-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2602ms after the commit
+2026-12-26T14:55:06-06:00 hostname org_kde_powerdevil[7293]: [ 30475][1866.484183]    prop_hotplug:    1
+2026-12-26T14:55:08-06:00 hostname org_kde_powerdevil[7293]: [ 30475][1868.533831]    prop_hotplug:    1
+2026-12-26T14:55:13-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:14-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:14-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:15-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:15-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:16-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:16-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:17-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:17-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:18-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:18-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:19-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:19-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:20-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:20-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:21-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 8768ms after the commit
+2026-12-26T14:55:21-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 7849ms after the commit
+2026-12-26T14:55:24-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:25-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:25-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2605ms after the commit
+2026-12-26T14:55:25-06:00 hostname org_kde_powerdevil[7293]: [ 30648][1885.632113]    prop_hotplug:    1
+2026-12-26T14:55:27-06:00 hostname org_kde_powerdevil[7293]: [ 30648][1887.686358]    prop_hotplug:    1
+2026-12-26T14:55:33-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:33-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:34-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:34-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:35-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:35-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:36-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:36-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 4606ms after the commit
+2026-12-26T14:55:36-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 3676ms after the commit
+2026-12-26T14:55:38-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:38-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:39-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:39-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:40-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:40-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:41-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:41-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:41-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 4619ms after the commit
+2026-12-26T14:55:41-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 4151ms after the commit
+2026-12-26T14:55:42-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:43-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1385ms after the commit
+2026-12-26T14:55:43-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:44-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:44-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1987ms after the commit
+2026-12-26T14:55:44-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1526ms after the commit
+2026-12-26T14:55:45-06:00 hostname org_kde_powerdevil[7293]: [ 31053][1904.773339]    prop_hotplug:    1
+2026-12-26T14:55:47-06:00 hostname org_kde_powerdevil[7293]: [ 31053][1906.824194]    prop_hotplug:    1
+2026-12-26T14:55:50-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:50-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:50-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1383ms after the commit
+2026-12-26T14:55:50-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1376ms after the commit
+2026-12-26T14:55:51-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:52-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:53-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:54-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:55:55-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 4154ms after the commit
+2026-12-26T14:56:01-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:02-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:03-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:03-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 3438ms after the commit
+2026-12-26T14:56:03-06:00 hostname org_kde_powerdevil[7293]: [ 31217][1923.743306]    prop_hotplug:    1
+2026-12-26T14:56:06-06:00 hostname org_kde_powerdevil[7293]: [ 31217][1925.815392]    prop_hotplug:    1
+2026-12-26T14:56:09-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:10-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1390ms after the commit
+2026-12-26T14:56:10-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:11-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:11-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:12-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2292ms after the commit
+2026-12-26T14:56:12-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1842ms after the commit
+2026-12-26T14:56:14-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:15-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:16-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:17-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:18-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 4807ms after the commit
+2026-12-26T14:56:19-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:20-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:21-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2779ms after the commit
+2026-12-26T14:56:22-06:00 hostname org_kde_powerdevil[7293]: [ 31353][1942.721074]    prop_hotplug:    1
+2026-12-26T14:56:25-06:00 hostname org_kde_powerdevil[7293]: [ 31353][1944.792833]    prop_hotplug:    1
+2026-12-26T14:56:27-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:27-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:28-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:28-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:29-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:29-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:30-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:30-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:31-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:31-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:31-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 5097ms after the commit
+2026-12-26T14:56:31-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 5102ms after the commit
+2026-12-26T14:56:32-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:32-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1391ms after the commit
+2026-12-26T14:56:33-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:33-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:34-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:34-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:35-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:35-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:36-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:36-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:37-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:37-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:38-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:38-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:39-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:39-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:40-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:40-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:41-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:41-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 9301ms after the commit
+2026-12-26T14:56:41-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 8849ms after the commit
+2026-12-26T14:56:41-06:00 hostname org_kde_powerdevil[7293]: [ 31756][1961.702793]    prop_hotplug:    1
+2026-12-26T14:56:44-06:00 hostname org_kde_powerdevil[7293]: [ 31756][1963.774875]    prop_hotplug:    1
+2026-12-26T14:56:55-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:55-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:56-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:56-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:57-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:57-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:58-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:58-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:59-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:56:59-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:00-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:00-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:00-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 6328ms after the commit
+2026-12-26T14:57:00-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 6317ms after the commit
+2026-12-26T14:57:01-06:00 hostname org_kde_powerdevil[7293]: [ 31909][1980.863619]    prop_hotplug:    1
+2026-12-26T14:57:03-06:00 hostname org_kde_powerdevil[7293]: [ 31909][1982.916039]    prop_hotplug:    1
+2026-12-26T14:57:10-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:10-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:11-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:11-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:12-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:12-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:13-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:13-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:14-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:14-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:15-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:15-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:16-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:16-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:17-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:17-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:18-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:18-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:19-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:19-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:19-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 10128ms after the commit
+2026-12-26T14:57:19-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 10133ms after the commit
+2026-12-26T14:57:20-06:00 hostname org_kde_powerdevil[7293]: [ 32036][1999.989861]    prop_hotplug:    1
+2026-12-26T14:57:22-06:00 hostname org_kde_powerdevil[7293]: [ 32036][2002.067901]    prop_hotplug:    1
+2026-12-26T14:57:39-06:00 hostname org_kde_powerdevil[7293]: [ 32516][2018.953115]    prop_hotplug:    1
+2026-12-26T14:57:41-06:00 hostname org_kde_powerdevil[7293]: [ 32516][2021.023891]    prop_hotplug:    1
+2026-12-26T14:57:43-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:43-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:44-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:44-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:45-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:45-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:45-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 3217ms after the commit
+2026-12-26T14:57:45-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 3683ms after the commit
+2026-12-26T14:57:47-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:47-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:48-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:48-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:49-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:49-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:50-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:50-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:51-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:51-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:52-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:52-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:53-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:53-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:54-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:54-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:55-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:55-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:56-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:56-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:57-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:57-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:57:57-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 11154ms after the commit
+2026-12-26T14:57:57-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 11159ms after the commit
+2026-12-26T14:57:58-06:00 hostname org_kde_powerdevil[7293]: [ 32659][2037.907179]    prop_hotplug:    1
+2026-12-26T14:58:00-06:00 hostname org_kde_powerdevil[7293]: [ 32659][2039.984309]    prop_hotplug:    1
+2026-12-26T14:58:09-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:09-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:10-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:10-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:11-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:11-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:12-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:12-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:13-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:13-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:14-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:14-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:15-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:15-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:16-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:16-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 8390ms after the commit
+2026-12-26T14:58:16-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 7926ms after the commit
+2026-12-26T14:58:17-06:00 hostname org_kde_powerdevil[7293]: [ 32863][2056.870485]    prop_hotplug:    1
+2026-12-26T14:58:19-06:00 hostname org_kde_powerdevil[7293]: [ 32863][2058.944601]    prop_hotplug:    1
+2026-12-26T14:58:22-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:23-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1376ms after the commit
+2026-12-26T14:58:24-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:24-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1383ms after the commit
+2026-12-26T14:58:25-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:26-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1834ms after the commit
+2026-12-26T14:58:26-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:27-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:27-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:27-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2307ms after the commit
+2026-12-26T14:58:27-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1401ms after the commit
+2026-12-26T14:58:28-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:29-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1384ms after the commit
+2026-12-26T14:58:29-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:30-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:30-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:31-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:31-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:32-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:32-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:33-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:33-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:34-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:34-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:35-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:35-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:58:36-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 7251ms after the commit
+2026-12-26T14:58:36-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 6792ms after the commit
+2026-12-26T14:58:36-06:00 hostname org_kde_powerdevil[7293]: [ 33265][2076.052541]    prop_hotplug:    1
+2026-12-26T14:58:38-06:00 hostname org_kde_powerdevil[7293]: [ 33265][2078.106066]    prop_hotplug:    1
+2026-12-26T14:58:49-06:00 hostname kernel: amdgpu 0000:c2:00.0: amdgpu: [drm] *ERROR* [CRTC:87:crtc-0] hw_done or flip_done timed out
+2026-12-26T14:58:55-06:00 hostname org_kde_powerdevil[7293]: [ 33471][2094.980761]    prop_hotplug:    1
+2026-12-26T14:58:57-06:00 hostname org_kde_powerdevil[7293]: [ 33471][2097.064342]    prop_hotplug:    1
+2026-12-26T14:59:00-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:00-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:01-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1848ms after the commit
+2026-12-26T14:59:01-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1849ms after the commit
+2026-12-26T14:59:02-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:03-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:03-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:04-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:04-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:05-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 3210ms after the commit
+2026-12-26T14:59:05-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2752ms after the commit
+2026-12-26T14:59:06-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:06-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:06-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1390ms after the commit
+2026-12-26T14:59:07-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:07-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:08-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:08-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:09-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:09-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:10-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:10-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:11-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:11-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:12-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:12-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:13-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:13-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T14:59:13-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 8851ms after the commit
+2026-12-26T14:59:13-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 7459ms after the commit
+2026-12-26T14:59:14-06:00 hostname org_kde_powerdevil[7293]: [ 33592][2113.952417]    prop_hotplug:    1
+2026-12-26T14:59:16-06:00 hostname org_kde_powerdevil[7293]: [ 33592][2116.025006]    prop_hotplug:    1
+2026-12-26T14:59:27-06:00 hostname kernel: amdgpu 0000:c2:00.0: amdgpu: [drm] *ERROR* [CRTC:87:crtc-0] hw_done or flip_done timed out
+2026-12-26T14:59:33-06:00 hostname org_kde_powerdevil[7293]: [ 33756][2132.908990]    prop_hotplug:    1
+2026-12-26T14:59:35-06:00 hostname org_kde_powerdevil[7293]: [ 33756][2134.985164]    prop_hotplug:    1
+2026-12-26T14:59:46-06:00 hostname kernel: amdgpu 0000:c2:00.0: amdgpu: [drm] *ERROR* [CRTC:87:crtc-0] hw_done or flip_done timed out
+2026-12-26T14:59:52-06:00 hostname org_kde_powerdevil[7293]: [ 34161][2151.865829]    prop_hotplug:    1
+2026-12-26T14:59:54-06:00 hostname org_kde_powerdevil[7293]: [ 34161][2153.934811]    prop_hotplug:    1
+2026-12-26T15:00:02-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:03-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:03-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:04-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1841ms after the commit
+2026-12-26T15:00:04-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2776ms after the commit
+2026-12-26T15:00:11-06:00 hostname org_kde_powerdevil[7293]: [ 34235][2170.826378]    prop_hotplug:    1
+2026-12-26T15:00:13-06:00 hostname org_kde_powerdevil[7293]: [ 34235][2172.907281]    prop_hotplug:    1
+2026-12-26T15:00:16-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:16-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:17-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:17-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:18-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:18-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:19-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:19-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:20-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:20-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:21-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:21-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:21-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 6437ms after the commit
+2026-12-26T15:00:21-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 6439ms after the commit
+2026-12-26T15:00:22-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:23-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:23-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:24-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:24-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:25-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:25-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:26-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:26-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:27-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:27-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:28-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:28-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:29-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:29-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:29-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 8078ms after the commit
+2026-12-26T15:00:29-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 7168ms after the commit
+2026-12-26T15:00:30-06:00 hostname org_kde_powerdevil[7293]: [ 34336][2189.886396]    prop_hotplug:    1
+2026-12-26T15:00:32-06:00 hostname org_kde_powerdevil[7293]: [ 34336][2191.946431]    prop_hotplug:    1
+2026-12-26T15:00:34-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:34-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:35-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:35-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:36-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:36-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:37-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:37-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:38-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:38-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:39-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:39-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:40-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:40-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:41-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:41-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:42-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:42-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:43-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:43-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:44-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:44-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:45-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:45-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:46-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:46-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:47-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:47-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:00:48-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 14834ms after the commit
+2026-12-26T15:00:48-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 14842ms after the commit
+2026-12-26T15:00:49-06:00 hostname org_kde_powerdevil[7293]: [ 34817][2208.827044]    prop_hotplug:    1
+2026-12-26T15:00:51-06:00 hostname org_kde_powerdevil[7293]: [ 34817][2210.896081]    prop_hotplug:    1
+2026-12-26T15:01:08-06:00 hostname org_kde_powerdevil[7293]: [ 34991][2227.783114]    prop_hotplug:    1
+2026-12-26T15:01:10-06:00 hostname org_kde_powerdevil[7293]: [ 34991][2229.866076]    prop_hotplug:    1
+2026-12-26T15:01:12-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:12-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:13-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:13-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:14-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:14-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:15-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:15-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:16-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:16-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:17-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:17-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:18-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:18-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:19-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:19-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:20-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:20-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 8765ms after the commit
+2026-12-26T15:01:21-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 9709ms after the commit
+2026-12-26T15:01:22-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:22-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:23-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:23-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:24-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:24-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:25-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:25-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:25-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 4601ms after the commit
+2026-12-26T15:01:25-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 4147ms after the commit
+2026-12-26T15:01:27-06:00 hostname org_kde_powerdevil[7293]: [ 35082][2246.944378]    prop_hotplug:    1
+2026-12-26T15:01:29-06:00 hostname org_kde_powerdevil[7293]: [ 35082][2249.004179]    prop_hotplug:    1
+2026-12-26T15:01:33-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:34-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:34-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:35-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:35-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:36-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:36-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:37-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:37-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:38-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:38-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:39-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:39-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:40-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:40-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:41-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:41-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:42-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:42-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:43-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:43-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:44-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:44-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:45-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:45-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:01:46-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 12803ms after the commit
+2026-12-26T15:01:46-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 13737ms after the commit
+2026-12-26T15:01:46-06:00 hostname org_kde_powerdevil[7293]: [ 35556][2266.090515]    prop_hotplug:    1
+2026-12-26T15:01:48-06:00 hostname org_kde_powerdevil[7293]: [ 35556][2268.146263]    prop_hotplug:    1
+2026-12-26T15:01:59-06:00 hostname kernel: amdgpu 0000:c2:00.0: amdgpu: [drm] *ERROR* [CRTC:87:crtc-0] hw_done or flip_done timed out
+2026-12-26T15:02:03-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:02:03-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:02:04-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:02:04-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:02:05-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:02:05-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:02:05-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 3071ms after the commit
+2026-12-26T15:02:05-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 3067ms after the commit
+2026-12-26T15:02:05-06:00 hostname org_kde_powerdevil[7293]: [ 35771][2285.241431]    prop_hotplug:    1
+2026-12-26T15:02:07-06:00 hostname org_kde_powerdevil[7293]: [ 35771][2287.296674]    prop_hotplug:    1
+2026-12-26T15:02:20-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:02:20-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:02:21-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:02:21-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:02:22-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:02:22-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:02:23-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:02:23-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:02:24-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 4439ms after the commit
+2026-12-26T15:02:24-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 4442ms after the commit
+2026-12-26T15:02:24-06:00 hostname org_kde_powerdevil[7293]: [ 35867][2304.379258]    prop_hotplug:    1
+2026-12-26T15:02:26-06:00 hostname org_kde_powerdevil[7293]: [ 35867][2306.436934]    prop_hotplug:    1
+2026-12-26T15:02:43-06:00 hostname org_kde_powerdevil[7293]: [ 36265][2323.315684]    prop_hotplug:    1
+2026-12-26T15:02:44-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 1000 milliseconds - attempt no. 1
+2026-12-26T15:02:45-06:00 hostname org_kde_powerdevil[7293]: [ 36265][2325.396781]    prop_hotplug:    1
+2026-12-26T15:03:02-06:00 hostname org_kde_powerdevil[7293]: [ 36367][2342.279428]    prop_hotplug:    1
+2026-12-26T15:03:03-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 1000 milliseconds - attempt no. 1
+2026-12-26T15:03:04-06:00 hostname org_kde_powerdevil[7293]: [ 36367][2344.356410]    prop_hotplug:    1
+2026-12-26T15:03:07-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:07-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:08-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:08-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:09-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:09-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:10-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:10-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:11-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:11-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:12-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:12-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:13-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:13-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:14-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:14-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:15-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:15-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:16-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:16-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:17-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:17-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:18-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:18-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:19-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:19-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:20-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:20-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:21-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 15004ms after the commit
+2026-12-26T15:03:21-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 15000ms after the commit
+2026-12-26T15:03:21-06:00 hostname org_kde_powerdevil[7293]: [ 36457][2361.325213]    prop_hotplug:    1
+2026-12-26T15:03:22-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 1000 milliseconds - attempt no. 1
+2026-12-26T15:03:23-06:00 hostname org_kde_powerdevil[7293]: [ 36457][2363.399489]    prop_hotplug:    1
+2026-12-26T15:03:34-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:34-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:35-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:35-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:36-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:36-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:37-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:37-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:38-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:38-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:39-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 5994ms after the commit
+2026-12-26T15:03:39-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 6000ms after the commit
+2026-12-26T15:03:40-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: ddca_get_non_table_vcp_value -3007
+2026-12-26T15:03:41-06:00 hostname org_kde_powerdevil[7293]: [ 36915][2381.198092]    prop_hotplug:    1
+2026-12-26T15:03:41-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 1000 milliseconds - attempt no. 1
+2026-12-26T15:03:42-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 1000 milliseconds - attempt no. 1
+2026-12-26T15:03:50-06:00 hostname org_kde_powerdevil[7293]: [ 37047][2390.586433]    prop_hotplug:    1
+2026-12-26T15:03:56-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:56-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1376ms after the commit
+2026-12-26T15:03:57-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:57-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:58-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:58-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:59-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:03:59-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:00-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:00-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:01-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:01-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:02-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:02-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:03-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:03-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:04-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:04-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:05-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:05-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:06-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:06-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:07-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:07-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:08-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:08-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:09-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:09-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:10-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:10-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:11-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:11-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:12-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:12-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:13-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:04:13-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 17370ms after the commit
+2026-12-26T15:04:13-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 16934ms after the commit
+2026-12-26T15:04:13-06:00 hostname org_kde_powerdevil[7293]: [ 37111][2413.650467]    prop_hotplug:    1
+2026-12-26T15:04:14-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 1000 milliseconds - attempt no. 1
+2026-12-26T15:04:15-06:00 hostname org_kde_powerdevil[7293]: [ 37111][2415.696154]    prop_hotplug:    1
+2026-12-26T15:04:28-06:00 hostname kernel: amdgpu 0000:c2:00.0: amdgpu: [drm] *ERROR* [CRTC:87:crtc-0] hw_done or flip_done timed out
+2026-12-26T15:04:32-06:00 hostname org_kde_powerdevil[7293]: [ 37330][2432.589390]    prop_hotplug:    1
+2026-12-26T15:04:33-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 1000 milliseconds - attempt no. 1
+2026-12-26T15:04:34-06:00 hostname org_kde_powerdevil[7293]: [ 37330][2434.666669]    prop_hotplug:    1
+2026-12-26T15:04:46-06:00 hostname kernel: amdgpu 0000:c2:00.0: amdgpu: [drm] *ERROR* [CRTC:87:crtc-0] hw_done or flip_done timed out
+2026-12-26T15:04:51-06:00 hostname org_kde_powerdevil[7293]: [ 37726][2451.644106]    prop_hotplug:    1
+2026-12-26T15:04:52-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 1000 milliseconds - attempt no. 1
+2026-12-26T15:04:53-06:00 hostname org_kde_powerdevil[7293]: [ 37726][2453.706194]    prop_hotplug:    1
+2026-12-26T15:05:05-06:00 hostname kernel: amdgpu 0000:c2:00.0: amdgpu: [drm] *ERROR* [CRTC:91:crtc-1] hw_done or flip_done timed out
+2026-12-26T15:05:07-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:07-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:08-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:08-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:09-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:09-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:10-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 3758ms after the commit
+2026-12-26T15:05:10-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 3762ms after the commit
+2026-12-26T15:05:10-06:00 hostname org_kde_powerdevil[7293]: [ 37838][2470.605245]    prop_hotplug:    1
+2026-12-26T15:05:11-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 1000 milliseconds - attempt no. 1
+2026-12-26T15:05:12-06:00 hostname org_kde_powerdevil[7293]: [ 37838][2472.666967]    prop_hotplug:    1
+2026-12-26T15:05:29-06:00 hostname org_kde_powerdevil[7293]: [ 37958][2489.554803]    prop_hotplug:    1
+2026-12-26T15:05:30-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 1000 milliseconds - attempt no. 1
+2026-12-26T15:05:31-06:00 hostname org_kde_powerdevil[7293]: [ 37958][2491.635820]    prop_hotplug:    1
+2026-12-26T15:05:34-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:35-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1842ms after the commit
+2026-12-26T15:05:36-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:36-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:37-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:37-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:38-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:38-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:39-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:39-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:40-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:40-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:41-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:41-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:42-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:42-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:43-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:43-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:44-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:44-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:45-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:45-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:46-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:46-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:47-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:47-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:48-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:48-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:05:48-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 13176ms after the commit
+2026-12-26T15:05:48-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 13182ms after the commit
+2026-12-26T15:05:48-06:00 hostname org_kde_powerdevil[7293]: [ 38354][2508.628170]    prop_hotplug:    1
+2026-12-26T15:05:49-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 1000 milliseconds - attempt no. 1
+2026-12-26T15:05:50-06:00 hostname org_kde_powerdevil[7293]: [ 38354][2510.674698]    prop_hotplug:    1
+2026-12-26T15:06:01-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:01-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 1378ms after the commit
+2026-12-26T15:06:01-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:02-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:02-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:03-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:03-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:04-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:04-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:05-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:05-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:06-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:06-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:07-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:07-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 6987ms after the commit
+2026-12-26T15:06:07-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 6078ms after the commit
+2026-12-26T15:06:07-06:00 hostname org_kde_powerdevil[7293]: [ 38557][2527.563155]    prop_hotplug:    1
+2026-12-26T15:06:08-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 1000 milliseconds - attempt no. 1
+2026-12-26T15:06:09-06:00 hostname org_kde_powerdevil[7293]: [ 38557][2529.637419]    prop_hotplug:    1
+2026-12-26T15:06:12-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:12-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:13-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:13-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:14-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:14-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:15-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:15-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:16-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:16-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:17-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:17-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:18-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:18-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:19-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:19-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:20-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:20-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:21-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:21-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 10159ms after the commit
+2026-12-26T15:06:21-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 9688ms after the commit
+2026-12-26T15:06:22-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:23-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:24-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:25-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:26-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 4709ms after the commit
+2026-12-26T15:06:26-06:00 hostname org_kde_powerdevil[7293]: [ 38737][2546.572389]    prop_hotplug:    1
+2026-12-26T15:06:27-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 1000 milliseconds - attempt no. 1
+2026-12-26T15:06:28-06:00 hostname org_kde_powerdevil[7293]: [ 38737][2548.646163]    prop_hotplug:    1
+2026-12-26T15:06:40-06:00 hostname kernel: amdgpu 0000:c2:00.0: amdgpu: [drm] *ERROR* [CRTC:91:crtc-1] hw_done or flip_done timed out
+2026-12-26T15:06:45-06:00 hostname org_kde_powerdevil[7293]: [ 39169][2565.534058]    prop_hotplug:    1
+2026-12-26T15:06:46-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 1000 milliseconds - attempt no. 1
+2026-12-26T15:06:47-06:00 hostname org_kde_powerdevil[7293]: [ 39169][2567.606140]    prop_hotplug:    1
+2026-12-26T15:06:51-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:51-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:52-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:52-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:53-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:53-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:54-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:54-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:55-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:55-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:56-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:56-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:57-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:57-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:58-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:58-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:59-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:06:59-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:07:00-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:07:00-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:07:00-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 10151ms after the commit
+2026-12-26T15:07:00-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 10149ms after the commit
+2026-12-26T15:07:02-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:07:02-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:07:03-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:07:03-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:07:04-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:07:04-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:07:04-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 3336ms after the commit
+2026-12-26T15:07:04-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 3334ms after the commit
+2026-12-26T15:07:04-06:00 hostname org_kde_powerdevil[7293]: [ 39287][2584.506473]    prop_hotplug:    1
+2026-12-26T15:07:05-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 1000 milliseconds - attempt no. 1
+2026-12-26T15:07:06-06:00 hostname org_kde_powerdevil[7293]: [ 39287][2586.577217]    prop_hotplug:    1
+2026-12-26T15:07:18-06:00 hostname kernel: amdgpu 0000:c2:00.0: amdgpu: [drm] *ERROR* [CRTC:87:crtc-0] hw_done or flip_done timed out
+2026-12-26T15:07:20-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:07:21-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:07:21-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:07:22-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:07:22-06:00 hostname kwin_wayland[7151]: Pageflip timed out! This is a bug in the amdgpu kernel driver
+2026-12-26T15:07:23-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 2848ms after the commit
+2026-12-26T15:07:23-06:00 hostname kwin_wayland[7151]: Pageflip arrived after all, 3768ms after the commit
+2026-12-26T15:07:23-06:00 hostname org_kde_powerdevil[7293]: [ 39484][2603.454060]    prop_hotplug:    1
+2026-12-26T15:07:24-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 1000 milliseconds - attempt no. 1
+2026-12-26T15:07:25-06:00 hostname org_kde_powerdevil[7293]: [ 39484][2605.545917]    prop_hotplug:    1
+2026-12-26T15:07:37-06:00 hostname kernel: amdgpu 0000:c2:00.0: amdgpu: [drm] *ERROR* [CRTC:91:crtc-1] hw_done or flip_done timed out
+2026-12-26T15:07:42-06:00 hostname org_kde_powerdevil[7293]: [ 39901][2622.421296]    prop_hotplug:    1
+2026-12-26T15:07:43-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 1000 milliseconds - attempt no. 1
+2026-12-26T15:07:44-06:00 hostname org_kde_powerdevil[7293]: [ 39901][2624.496714]    prop_hotplug:    1
+2026-12-26T15:08:01-06:00 hostname org_kde_powerdevil[7293]: [ 39997][2641.392176]    prop_hotplug:    1
+2026-12-26T15:08:02-06:00 hostname org_kde_powerdevil[7293]: [DDCutilDisplay]: "XV272U W2" retrying to set DDC/CI brightness in 1000 milliseconds - attempt no. 1
+2026-12-26T15:08:03-06:00 hostname org_kde_powerdevil[7293]: [ 39997][2643.473227]    prop_hotplug:    1
+2026-12-26T15:08:29-06:00 hostname org_kde_powerdevil[7293]: [ 40139][2669.755581]    prop_hotplug:    1
